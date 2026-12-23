@@ -1,0 +1,6 @@
+name: Hello GitHub Action
+description: My first GitHub Action
+
+runs:
+  using: node20
+  main: index.js
