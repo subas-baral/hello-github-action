@@ -1,15 +1,12 @@
-name: My First Workflow
+name: self host runner
 
-on: 
-  push:
+on:
+  workflow_dispatch:
 
 jobs:
-  hello:
-    runs-on: ubuntu-latest
+  test:
+    runs-on: [ self-hosted, linux ]
 
     steps:
-      - name: checkout repository
-        uses: actions/checkout@v4
-        
-      - name: Run My Action
-        uses: ./
+      - name: print welcome
+        run: echo "welcome chintu" 
